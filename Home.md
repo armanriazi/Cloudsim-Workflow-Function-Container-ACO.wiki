@@ -12,11 +12,8 @@ Nowadays with the development of technology, we observe an increase in the numbe
 
 Keywords: [[Cloud]]Computing, #ContainerAllocation, [[Workflow]], #ACO
 
-??? info
-     <a href=
-     "https://github.com/armanriazi/Cloudsim-Workflow-Function-Container-ACO">Getting Project-OpenSource</a>
 
-     <iframe src="https://drive.google.com/file/d/1VIpOwOa1r9XPfNfGD7re6VazoJchVezn/preview" width="640" height="480" allow="autoplay"></iframe>
+[PDF Full-Thesis](https://drive.google.com/file/d/1VIpOwOa1r9XPfNfGD7re6VazoJchVezn/preview)
 
 ---
 
